@@ -1,0 +1,10 @@
+[package]
+name = "core-gpu"
+version = "0.0.1"
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+wgpu = "30.0.0"
+winit = "0.30.13"
